@@ -7,6 +7,6 @@ from .models import User
 @admin.register(User)
 class UserAdmin(BaseUserAdmin):
     fieldsets = BaseUserAdmin.fieldsets + (
-        ('Корпоративные данные', {'fields': ('phone', 'employee')}),
+        ("Корпоративные данные", {"fields": ("phone", "employee")}),
     )
-    list_display = ('username', 'last_name', 'first_name', 'employee', 'is_staff')
+    list_display = ("username", "last_name", "first_name", "employee", "is_staff")
